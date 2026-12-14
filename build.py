@@ -10,10 +10,10 @@ SITE = "https://download.axomrank.com"
 FILES = json.loads((ROOT / "data/files.json").read_text())
 
 def prep(files):
-    """Drop duplicate PDFs (same name and size) and give PYQ papers readable titles from catalog.json."""
-    cat = {(c["exam"], c["year"], c["paper_code"]): c["paper_title"] for c in json.loads((ROOT / "data/pyq-catalog.json").read_text())}
+    """Drop duplicate PDFs (same name and size) and give PYQ papers readable titles from assam-exam-pyq pipeline/checked_bank/papers.json."""
+    cat = {(c["exam"], int(c["cycle"]), c["paper"]): c["title"] for c in json.loads((ROOT / "data/pyq-papers.json").read_text())}
     seen, out = set(), []
-    for f in sorted(files, key=lambda f: f["path"].startswith("dataset/")):
+    for f in files:
         stem = f["path"].rsplit("/", 1)[-1].rsplit(".", 1)[0]
         if (stem, f["size"]) in seen: continue
         seen.add((stem, f["size"]))
