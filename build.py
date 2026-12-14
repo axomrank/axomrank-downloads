@@ -129,17 +129,39 @@ home = f"""<section class="hero"><p class="eyebrow">Free · No sign-up</p>
 <p class="lede" lang="as">অসমৰ চৰকাৰী পৰীক্ষাৰ পাঠ্যক্ৰম, পূৰ্বৰ প্ৰশ্নকাকত আৰু জাননী — বিনামূলীয়া ডাউনলোড।</p>
 <p class="lede">Syllabus, previous-year question papers, answer keys and official notices for ADRE, APSC CCE, Assam TET, Assam Police and {len(boards)} recruiting boards. {len(FILES)} files, {size(total)} in all.</p>
 <dl class="facts"><div><dt>{sum(map(len, posts.values())) + kc.get("syllabus",0)}</dt><dd>Syllabus guides and PDFs</dd></div><div><dt>{kc.get("question-paper",0)}</dt><dd>Question papers</dd></div><div><dt>{kc.get("notice",0)}</dt><dd>Notices</dd></div><div><dt>{len(boards)}</dt><dd>Boards</dd></div></dl></section>
+<section class="cta card"><p class="eyebrow">New · Free</p><h2>Solved Papers ebooks</h2><p>ADRE, APSC CCE, TET, Assam Police and DME papers with answer keys and explanations, plus an Assam history timeline poster.</p><p><a class="btn" href="ebooks/">Get the free ebooks</a></p></section>
 <section><h2>Choose your board</h2><div class="grid two three boards">{cards}</div></section>
 <section class="cta card"><h2>Downloaded the paper? Now practise it.</h2><p>Every previous-year question is in the AxomRank app with answers and explanations, in English and Assamese. Free, and it works offline.</p>
 <p><a class="btn" href="https://app.axomrank.com/?utm_source=download&amp;utm_medium=cta">Open the free app</a> <a class="btn plain" href="https://mock.axomrank.com/">Take a mock test</a></p></section>
 <section><h2>Search every file</h2>{filterbar(kc)}<ul class="files" id="files">{allrows}</ul><p class="empty muted" hidden>No file matches. Try fewer words.</p></section>"""
 (out / "index.html").write_text(page("Assam govt exam syllabus and previous year papers PDF download | AxomRank", "Free PDF downloads for Assam government exams: ADRE, APSC CCE, Assam TET, Assam Police. Syllabus, previous year question papers, answer keys and notices.", "/", home))
 
+# free ebooks page
+REL = "https://github.com/axomrank/axomrank-downloads/releases/download/ebooks-2026-12/"
+EBOOKS = [("adre-solved-papers", "ADRE Solved Papers", "SLRC Grade III and IV, 2022 and 2024", "10 papers · 1,290 questions · 105 pages", 5.4),
+  ("apsc-cce-prelims-solved-papers", "APSC CCE Prelims Solved Papers", "General Studies I and II, 2023 to 2025", "6 papers · 529 questions · 102 pages", 7.0),
+  ("assam-tet-solved-papers", "Assam TET Solved Papers", "TET and HS TET, 2021", "3 papers · 320 questions · 35 pages", 1.3),
+  ("assam-police-solved-papers", "Assam Police Solved Papers", "SI and Constable written tests, 2025", "2 papers · 200 questions · 18 pages", 0.8),
+  ("assam-health-dme-solved-papers", "Assam Health (DME) Solved Papers", "Grade III Technical and Non-Technical, 2025", "2 papers · 59 questions · 12 pages", 0.5)]
+def bookcard(slug_, title, sub, facts, mb, href=None, label="Download PDF"):
+    return f"""<article class="card book"><img src="../assets/ebooks/{slug_}.jpg" alt="Cover of {e(title)}" width="238" height="337" loading="lazy">
+<div><h3>{e(title)}</h3><p class="small">{e(sub)}</p><p class="small muted">{e(facts)} · {mb} MB</p><a class="btn small" href="{href or REL + slug_ + '.pdf'}">{label}</a></div></article>"""
+eb = f"""<nav class="crumb small"><a href="../">All downloads</a> / Free ebooks</nav>
+<section class="hero"><p class="eyebrow">Free · No sign-up</p><h1>Free ebooks for Assam exams</h1>
+<p class="lede" lang="as">অসমৰ পৰীক্ষাৰ বাবে বিনামূলীয়া ই-বুক।</p>
+<p class="lede">Real previous-year papers printed in full, each followed by its answer key and explanations. Every answer says whether it comes from the board's official key or from AxomRank. Download, print, share.</p></section>
+<section><h2>Solved Papers</h2><div class="grid two books">{"".join(bookcard(*b) for b in EBOOKS)}</div></section>
+<section><h2>Poster</h2><div class="grid two books">{bookcard("assam-through-the-ages", "Assam Through the Ages", "59 key dates from c. 350 CE to today, in English and Assamese", "A2 poster for your study wall", 0.2, REL + "assam-through-the-ages-A2.pdf", "Download print PDF")}</div>
+<p class="small"><a href="{REL}assam-through-the-ages.png">Download as an image (PNG, 1 MB)</a> for your phone.</p></section>
+<section class="cta card"><h2>Rather sit the paper against the clock?</h2><p>The same papers are free timed mock tests, with negative marking and a subject-wise report.</p><p><a class="btn" href="https://mock.axomrank.com/">Take a mock test</a></p></section>"""
+(out / "ebooks").mkdir(); (out / "ebooks/index.html").write_text(page("Free Assam exam ebooks: ADRE, APSC, TET, Police solved papers PDF | AxomRank", "Free PDF ebooks of solved previous-year papers for ADRE, APSC CCE Prelims, Assam TET, Assam Police and DME, with answer keys and explanations, plus an Assam history timeline poster.", "/ebooks/", eb, 1))
+urls_extra = ["/ebooks/"]
+
 # static extras
 for name in ["dl.css", "dl.js", "CNAME", "robots.txt", "404.html", "axr-site.css"]:
     shutil.copy(ROOT / "static" / name, out / name)
 shutil.copytree(ROOT / "assets", out / "assets")
 (out / ".nojekyll").write_text("")
-urls = ["/"] + [f"/{slug(b)}/" for b in order] + [f"/{slug(b)}/{ps}/" for b in order for ps, _, _ in posts.get(b, [])]
+urls = ["/"] + urls_extra + [f"/{slug(b)}/" for b in order] + [f"/{slug(b)}/{ps}/" for b in order for ps, _, _ in posts.get(b, [])]
 (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{u}</loc></url>" for u in urls) + "</urlset>\n")
 print(f"built {len(FILES)} files, {len(boards)} boards -> dist/")
