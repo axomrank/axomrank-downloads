@@ -138,8 +138,8 @@ home = f"""<section class="hero"><p class="eyebrow">Free · No sign-up</p>
 
 # free ebooks page
 REL = "https://github.com/axomrank/axomrank-downloads/releases/download/ebooks-2026-12/"
-EBOOKS = [("adre-solved-papers", "ADRE Solved Papers", "SLRC Grade III and IV, 2022 and 2024", "10 papers · 1,290 questions · 104 pages", 5.1),
-  ("apsc-cce-prelims-solved-papers", "APSC CCE Prelims Solved Papers", "General Studies I and II, 2023 to 2025", "6 papers · 534 questions · 92 pages", 3.7),
+EBOOKS = [("adre-solved-papers", "ADRE Solved Papers", "SLRC Grade III and IV, 2022 and 2024", "10 papers · 1,290 questions · 104 pages", 4.5),
+  ("apsc-cce-prelims-solved-papers", "APSC CCE Prelims Solved Papers", "General Studies I and II, 2023 to 2025", "6 papers · 534 questions · 92 pages", 3.8),
   ("assam-tet-solved-papers", "Assam TET Solved Papers", "TET and HS TET, 2021", "3 papers · 320 questions · 35 pages", 1.0),
   ("assam-police-solved-papers", "Assam Police Solved Papers", "SI and Constable written tests, 2025", "2 papers · 200 questions · 18 pages", 0.7),
   ("assam-health-dme-solved-papers", "Assam Health (DME) Solved Papers", "Grade III Technical and Non-Technical, 2025", "2 papers · 96 questions · 12 pages", 0.4)]
