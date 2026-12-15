@@ -2,7 +2,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2022/papers/G3-P3-HSSLC.pdf",
-  "size": 1829960,
+  "size": 1950109,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2022,
@@ -11,7 +11,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2022/papers/G3-P4-Degree.pdf",
-  "size": 2050910,
+  "size": 2173680,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2022,
@@ -20,7 +20,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2022/papers/G3-P5-Driver.pdf",
-  "size": 1902361,
+  "size": 2021018,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2022,
@@ -29,7 +29,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2022/papers/G4-P1-HSLC.pdf",
-  "size": 2028196,
+  "size": 2183954,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2022,
@@ -38,7 +38,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2022/papers/G4-P2-ClassVIII.pdf",
-  "size": 2029983,
+  "size": 2183697,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2022,
@@ -47,7 +47,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/answer_keys/G3-P3-HSSLC_key.pdf",
-  "size": 176018,
+  "size": 190867,
   "board": "ADRE / SLRC",
   "kind": "answer-key",
   "year": 2024,
@@ -56,7 +56,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/answer_keys/G3-P4-Degree_key.pdf",
-  "size": 183833,
+  "size": 198860,
   "board": "ADRE / SLRC",
   "kind": "answer-key",
   "year": 2024,
@@ -65,7 +65,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/answer_keys/G3-P5-Driver_key.pdf",
-  "size": 29114,
+  "size": 45012,
   "board": "ADRE / SLRC",
   "kind": "answer-key",
   "year": 2024,
@@ -74,7 +74,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/answer_keys/G4-P1-HSLC_key.pdf",
-  "size": 27072,
+  "size": 42990,
   "board": "ADRE / SLRC",
   "kind": "answer-key",
   "year": 2024,
@@ -83,7 +83,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/answer_keys/G4-P2-ClassVIII_key.pdf",
-  "size": 27392,
+  "size": 43312,
   "board": "ADRE / SLRC",
   "kind": "answer-key",
   "year": 2024,
@@ -92,7 +92,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/papers/G3-P3-HSSLC.pdf",
-  "size": 1356040,
+  "size": 1490817,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2024,
@@ -101,7 +101,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/papers/G3-P4-Degree.pdf",
-  "size": 605757,
+  "size": 675176,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2024,
@@ -110,7 +110,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/papers/G3-P5-Driver.pdf",
-  "size": 373777,
+  "size": 441335,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2024,
@@ -119,7 +119,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/papers/G4-P1-HSLC.pdf",
-  "size": 472965,
+  "size": 540522,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2024,
@@ -128,7 +128,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/ADRE/2024/papers/G4-P2-ClassVIII.pdf",
-  "size": 1409530,
+  "size": 1559591,
   "board": "ADRE / SLRC",
   "kind": "question-paper",
   "year": 2024,
@@ -137,7 +137,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APDCL-AAO/2016/papers/Paper-I.pdf",
-  "size": 398486,
+  "size": 509948,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2016,
@@ -146,7 +146,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APDCL-AAO/2016/papers/Paper-II.pdf",
-  "size": 957186,
+  "size": 1296024,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2016,
@@ -155,7 +155,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-PHE/2023/answer_keys/AnsKey_GS_PHE_28_2023.pdf",
-  "size": 1120616,
+  "size": 1100753,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -164,7 +164,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-PHE/2023/papers/GS-AE-PHE-28-2023.pdf",
-  "size": 6244362,
+  "size": 5970085,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -173,7 +173,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-PHE/2025/answer_keys/AE_PHE_GS_Answerkey_31_2025.pdf",
-  "size": 1473725,
+  "size": 1501563,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -182,7 +182,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-PHE/2025/papers/AE-PHE-GS-QP-31-2025.pdf",
-  "size": 8030080,
+  "size": 8068438,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -191,7 +191,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-PWD/2023/answer_keys/Anskey_GS_GE_AE_PWRD_PWB&NHD_34_2023_05082024.pdf",
-  "size": 1171372,
+  "size": 1149505,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -200,7 +200,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-PWD/2023/papers/GS-AE-PWD.pdf",
-  "size": 4252377,
+  "size": 4074861,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -209,7 +209,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-WRD-Civil/2025/answer_keys/GS_Civil_Eng_answerkey_13_2025.pdf",
-  "size": 2538950,
+  "size": 2566236,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -218,7 +218,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-WRD-Civil/2025/papers/AE-Civil-WRD-GS-Paper-I-13-2025.pdf",
-  "size": 2919499,
+  "size": 2961257,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -227,7 +227,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-WRD-Mechanical/2025/answer_keys/GS&GE_Mech_Eng_answerkey_15_2025.pdf",
-  "size": 2555216,
+  "size": 2582502,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -236,7 +236,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AE-WRD-Mechanical/2025/papers/AE-Mecha-WRD-GS-GE-Paper-II-15-2025.pdf",
-  "size": 2085058,
+  "size": 2120989,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -245,7 +245,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_Accountancy_AAO_AEGCL_12_2024_08042025.pdf",
-  "size": 1895860,
+  "size": 1876582,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2024,
@@ -254,7 +254,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_GK_AAO_AEGCL_12_2024_08042025.pdf",
-  "size": 1313203,
+  "size": 1311764,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2024,
@@ -263,7 +263,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_Mathematics_AAO_AEGCL_12_2024_08042025.pdf",
-  "size": 1892539,
+  "size": 1870915,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2024,
@@ -272,7 +272,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_Statistics_AAO_AEGCL_12_2024_08042025.pdf",
-  "size": 1899748,
+  "size": 1879291,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2024,
@@ -281,7 +281,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-I-General-English-AAO-AEGCL.pdf",
-  "size": 1228090,
+  "size": 1262810,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2024,
@@ -290,7 +290,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-II-General-Knowledge-AAO-AEGCL.pdf",
-  "size": 4428056,
+  "size": 4461365,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2024,
@@ -299,7 +299,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-I-General-Mathematics-AAO-AEGCL.pdf",
-  "size": 248061,
+  "size": 275005,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2024,
@@ -308,7 +308,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Accountancy-AAO-AEGCL.pdf",
-  "size": 2431674,
+  "size": 2468672,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2024,
@@ -317,7 +317,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Mathematics-AAO-AEGCL.pdf",
-  "size": 2236421,
+  "size": 2279430,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2024,
@@ -326,7 +326,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Statistics-AAO-AEGCL.pdf",
-  "size": 2185648,
+  "size": 2221901,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2024,
@@ -335,7 +335,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Manager/2023/answer_keys/Anskey_GS_13_2023.pdf",
-  "size": 863163,
+  "size": 890427,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2023,
@@ -344,7 +344,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Assistant-Manager/2023/papers/AM-AEGCL-GS-13-2023.pdf",
-  "size": 5751341,
+  "size": 5788740,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2023,
@@ -353,7 +353,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Junior-Manager/2023/answer_keys/GS_ans_key_JR_Manager_AEGCL_14_2023_dated_28_04_2023.pdf",
-  "size": 1814609,
+  "size": 1841895,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2023,
@@ -362,7 +362,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-AEGCL-Junior-Manager/2023/papers/GS-JR-Manager-AEGCL-14-2023.pdf",
-  "size": 4136919,
+  "size": 4171691,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2023,
@@ -371,7 +371,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_Paper_II_Accountancy_AAO_APDCL_13_2024_25032025.pdf",
-  "size": 1802124,
+  "size": 1783501,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2024,
@@ -380,7 +380,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_Paper_II_Mathematics_AAO_APDCL_13_2024_25032025.pdf",
-  "size": 1682217,
+  "size": 1663882,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2024,
@@ -389,7 +389,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_Paper_II_Statistics_AAO_APDCL_13_2024_25032025.pdf",
-  "size": 1767240,
+  "size": 1746726,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2024,
@@ -398,7 +398,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/answer_keys/Anskey_Paper_I_GK_AAO_APDCL_13_2024_25032025.pdf",
-  "size": 1236862,
+  "size": 1236765,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2024,
@@ -407,7 +407,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-I-General-English-AAO-APDCL.pdf",
-  "size": 682600,
+  "size": 712098,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2024,
@@ -416,7 +416,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-I-Part-II-General-Knowledege-AAO-APDCL.pdf",
-  "size": 2570486,
+  "size": 2605206,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2024,
@@ -425,7 +425,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-I-Mathematics-AAO-APDCL.pdf",
-  "size": 209777,
+  "size": 236721,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2024,
@@ -434,7 +434,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Accountancy-AAO-APDCL.pdf",
-  "size": 13069739,
+  "size": 13113690,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2024,
@@ -443,7 +443,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Mathematics-AAO-APDCL.pdf",
-  "size": 3864295,
+  "size": 3898775,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2024,
@@ -452,7 +452,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Accounts-Officer/2024/papers/Paper-II-Part-II-Statistics-AAO-APDCL.pdf",
-  "size": 3755882,
+  "size": 3797270,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2024,
@@ -461,7 +461,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Manager-HR/2023/answer_keys/AKey_AM_HR_APDCL_072023_24092023.pdf",
-  "size": 1332574,
+  "size": 1294629,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2023,
@@ -470,7 +470,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Manager-HR/2023/papers/Asst-Mana-HR-APDCL-07-2023.pdf",
-  "size": 2798657,
+  "size": 2834691,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2023,
@@ -479,7 +479,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Manager-HR/2023/papers/Asst-Mana-HR-GS-APDCL-07-2023.pdf",
-  "size": 2666899,
+  "size": 2704231,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2023,
@@ -488,7 +488,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Manager/2023/answer_keys/AK_AM_APDCL_GS_06_2023_11092023.pdf",
-  "size": 1940546,
+  "size": 1922066,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2023,
@@ -497,7 +497,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Assistant-Manager/2023/papers/Asst-Mana-APDCL-GS-06-2023.pdf",
-  "size": 2454591,
+  "size": 2490625,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2023,
@@ -506,7 +506,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Junior-Manager/2023/answer_keys/34PSC_CON_Exam-07_2023-2024.pdf",
-  "size": 321524,
+  "size": 335879,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2023,
@@ -515,7 +515,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Junior-Manager/2023/answer_keys/anskey_GS_08-2023.pdf",
-  "size": 1113777,
+  "size": 1095587,
   "board": "APDCL",
   "kind": "answer-key",
   "year": 2023,
@@ -524,7 +524,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APDCL-Junior-Manager/2023/papers/Jun-Mana-GS-APDCL-08-2023.pdf",
-  "size": 2489407,
+  "size": 2524127,
   "board": "APDCL",
   "kind": "question-paper",
   "year": 2023,
@@ -533,7 +533,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APGCL-Assistant-Manager/2023/answer_keys/Anskey_GS_II_11_2023.pdf",
-  "size": 1139290,
+  "size": 1120464,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2023,
@@ -542,7 +542,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APGCL-Assistant-Manager/2023/answer_keys/Anskey_HR_Paper_I_11_2023.pdf",
-  "size": 1117283,
+  "size": 1097757,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2023,
@@ -551,7 +551,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APGCL-Assistant-Manager/2023/papers/Asst-Manager-APGCL-GS-11-2023.pdf",
-  "size": 3310221,
+  "size": 3347553,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2023,
@@ -560,7 +560,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APGCL-Assistant-Manager/2023/papers/Asst-Manager-APGCL-HR-11-2023.pdf",
-  "size": 2241090,
+  "size": 2275810,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2023,
@@ -569,7 +569,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APGCL-Junior-Manager/2023/answer_keys/GS_ans_key_Jr_Manager_APGCL_12_2023.pdf",
-  "size": 1832318,
+  "size": 1859604,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "answer-key",
   "year": 2023,
@@ -578,7 +578,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-APGCL-Junior-Manager/2023/papers/GS-JR-Manager-APGCL-12-2023.pdf",
-  "size": 4050936,
+  "size": 4093426,
   "board": "Power Sector (AEGCL/APGCL)",
   "kind": "question-paper",
   "year": 2023,
@@ -587,7 +587,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Agricultural-Development-Officer/2025/answer_keys/Ans_keys_Agriculture_ADO_09_25.pdf",
-  "size": 1053131,
+  "size": 1081337,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -596,7 +596,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Agricultural-Development-Officer/2025/answer_keys/Ans_keys_GS_ADO_09_25.pdf",
-  "size": 1170855,
+  "size": 1199164,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -605,7 +605,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Agricultural-Development-Officer/2025/papers/Exam-Paper-ADO-Agri-ADVT-09-25.pdf",
-  "size": 1973428,
+  "size": 2008197,
   "board": "APSC",
   "kind": "notice",
   "year": 2025,
@@ -614,7 +614,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Agricultural-Development-Officer/2025/papers/Exam-Paper-ADO-GS-ADVT-09-25.pdf",
-  "size": 4246148,
+  "size": 4080769,
   "board": "APSC",
   "kind": "notice",
   "year": 2025,
@@ -623,7 +623,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Architect/2025/answer_keys/AnsKey_GS_02_2025.pdf",
-  "size": 1061621,
+  "size": 1088885,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -632,7 +632,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Architect/2025/papers/GS-Asst-Architect-PWD-02-2025.pdf",
-  "size": 3332458,
+  "size": 3374727,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -641,7 +641,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Director-Cottage-Industries/2025/answer_keys/Asst_Dir_Cottage_Answer_Key_06_2025.pdf",
-  "size": 1132144,
+  "size": 1160125,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -650,7 +650,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Director-Cottage-Industries/2025/papers/GS-Asst-Dir-Cottage-Industries-06-2025.pdf",
-  "size": 2427654,
+  "size": 2467582,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -659,7 +659,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/answer_keys/Ans_Key_Claim_May_2023.pdf",
-  "size": 399414,
+  "size": 423368,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -668,7 +668,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/answer_keys/Anskey_ARO_Eco_25_2022.pdf",
-  "size": 1418657,
+  "size": 1399862,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -677,7 +677,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/answer_keys/Anskey_ARO_GS_25_2022.pdf",
-  "size": 1483296,
+  "size": 1464410,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -686,7 +686,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/answer_keys/Anskey_ARO_Maths_25_2022.pdf",
-  "size": 1493637,
+  "size": 1475338,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -695,7 +695,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/answer_keys/Anskey_ARO_Stats_25_2022.pdf",
-  "size": 1453402,
+  "size": 1434619,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -704,7 +704,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-ECO-252022.pdf",
-  "size": 2164643,
+  "size": 2201975,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -713,7 +713,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-GS-252022.pdf",
-  "size": 3193031,
+  "size": 3230363,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -722,7 +722,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-MATHS-252022.pdf",
-  "size": 1932009,
+  "size": 1969341,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -731,7 +731,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Assistant-Research-Officer/2022/papers/ARO-STATS-252022.pdf",
-  "size": 1977454,
+  "size": 2012174,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -740,7 +740,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2022/papers/Essay.pdf",
-  "size": 569533,
+  "size": 300358,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -749,7 +749,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-I.pdf",
-  "size": 869269,
+  "size": 600075,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -758,7 +758,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-II.pdf",
-  "size": 2124666,
+  "size": 1854881,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -767,7 +767,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-III.pdf",
-  "size": 1787350,
+  "size": 1517527,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -776,7 +776,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-IV.pdf",
-  "size": 2623462,
+  "size": 2353479,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -785,7 +785,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2022/papers/GS-V.pdf",
-  "size": 2100991,
+  "size": 1831153,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -794,7 +794,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2023/papers/ESSAY_CCM_2023.pdf",
-  "size": 823693,
+  "size": 849084,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -803,7 +803,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_III_CCE_MAIN_2023.pdf",
-  "size": 1401314,
+  "size": 1401530,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -812,7 +812,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_II_CCM_2023.pdf",
-  "size": 3330198,
+  "size": 3358725,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -821,7 +821,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_IV_CCM_2023.pdf",
-  "size": 5666289,
+  "size": 5697958,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -830,7 +830,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_I_CCM_2023.pdf",
-  "size": 2692070,
+  "size": 2719549,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -839,7 +839,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2023/papers/GS_V_CCM_2023.pdf",
-  "size": 980616,
+  "size": 1006839,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -848,7 +848,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-III_2024.pdf",
-  "size": 1599933,
+  "size": 1627440,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -857,7 +857,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-II_2024.pdf",
-  "size": 1376394,
+  "size": 1404063,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -866,7 +866,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-IV_2024.pdf",
-  "size": 3550135,
+  "size": 3459179,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -875,7 +875,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-I_2024.pdf",
-  "size": 1358332,
+  "size": 1340692,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -884,7 +884,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2024/papers/GS-V_2024.pdf",
-  "size": 1584717,
+  "size": 1560934,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -893,7 +893,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2024/papers/essay_2024.pdf",
-  "size": 335682,
+  "size": 351497,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -902,7 +902,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2025/papers/Essay_CCM_2025.pdf",
-  "size": 350515,
+  "size": 376386,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -911,7 +911,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-III_CCM_2025.pdf",
-  "size": 1639776,
+  "size": 1667111,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -920,7 +920,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-II_CCM_2025.pdf",
-  "size": 2667498,
+  "size": 2697760,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -929,7 +929,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-IV_CCM_2025.pdf",
-  "size": 2933375,
+  "size": 2963641,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -938,7 +938,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-I_CCM_2025.pdf",
-  "size": 1240882,
+  "size": 1268217,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -947,7 +947,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Mains/2025/papers/GENERAL_STUDIES-V_CCM_2025.pdf",
-  "size": 1484824,
+  "size": 1512157,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -956,7 +956,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2015/answer_keys/row165_29-01-2016_GS_A.pdf",
-  "size": 576394,
+  "size": 601557,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2015,
@@ -965,7 +965,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2015/answer_keys/row165_29-01-2016_GS_B.pdf",
-  "size": 579552,
+  "size": 604715,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2015,
@@ -974,7 +974,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2015/answer_keys/row165_29-01-2016_GS_C.pdf",
-  "size": 579418,
+  "size": 604581,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2015,
@@ -983,7 +983,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2015/answer_keys/row165_29-01-2016_GS_D.pdf",
-  "size": 581511,
+  "size": 606674,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2015,
@@ -992,7 +992,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2015/papers/GS.pdf",
-  "size": 3123679,
+  "size": 3147044,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2015,
@@ -1001,7 +1001,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2016/answer_keys/AnsKey_GS-A_CCP16.pdf",
-  "size": 1200220,
+  "size": 1224755,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2016,
@@ -1010,7 +1010,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2016/answer_keys/AnsKey_GS-B_CCP16.pdf",
-  "size": 1170794,
+  "size": 1195337,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2016,
@@ -1019,7 +1019,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2016/answer_keys/AnsKey_GS-C_CCP16.pdf",
-  "size": 1166546,
+  "size": 1191004,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2016,
@@ -1028,7 +1028,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2016/answer_keys/AnsKey_GS-D_CCP16.pdf",
-  "size": 1173274,
+  "size": 1197717,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2016,
@@ -1037,7 +1037,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2016/answer_keys/final_anskeys_cce16.pdf",
-  "size": 4301214,
+  "size": 4329901,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2016,
@@ -1046,7 +1046,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2016/papers/GS.pdf",
-  "size": 2795773,
+  "size": 2529402,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2016,
@@ -1055,7 +1055,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2018/papers/GS.pdf",
-  "size": 3182962,
+  "size": 3087527,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2018,
@@ -1064,7 +1064,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2020/answer_keys/AK_CC(P)_2020_GS_II_20092021.pdf",
-  "size": 2443418,
+  "size": 2433528,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2020,
@@ -1073,7 +1073,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2020/answer_keys/AK_CC(P)_2020_GS_I_20092021.pdf",
-  "size": 2722915,
+  "size": 2708077,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2020,
@@ -1082,7 +1082,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2020/papers/GS-I.pdf",
-  "size": 3357850,
+  "size": 3092602,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2020,
@@ -1091,7 +1091,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2020/papers/GS-II.pdf",
-  "size": 5773025,
+  "size": 5510101,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2020,
@@ -1100,7 +1100,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2022/answer_keys/AnsKey_CCEP_2022_GS_I.pdf",
-  "size": 114046,
+  "size": 141298,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -1109,7 +1109,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2022/answer_keys/AnsKey_CCEP_2022_GS_II.pdf",
-  "size": 99406,
+  "size": 126659,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -1118,7 +1118,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2022/answer_keys/Ans_Key_Claim_Format.pdf",
-  "size": 250427,
+  "size": 274353,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -1127,7 +1127,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2022/answer_keys/Notif_FAnsKey_CC(P)E_2022_17052023.pdf",
-  "size": 327457,
+  "size": 349650,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -1136,7 +1136,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2022/papers/GS-I.pdf",
-  "size": 5749618,
+  "size": 5474335,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -1145,7 +1145,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2022/papers/GS-II.pdf",
-  "size": 6586905,
+  "size": 6310143,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -1154,7 +1154,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2023/answer_keys/GS-II_key.pdf",
-  "size": 776397,
+  "size": 803661,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1163,7 +1163,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2023/answer_keys/GS-I_key.pdf",
-  "size": 885783,
+  "size": 913047,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1172,7 +1172,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2023/papers/GS-I.pdf",
-  "size": 5345732,
+  "size": 5388256,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1181,7 +1181,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2023/papers/GS-II.pdf",
-  "size": 4190789,
+  "size": 4233313,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1190,7 +1190,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2024/answer_keys/GS-II_key.pdf",
-  "size": 754802,
+  "size": 782066,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -1199,7 +1199,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2024/answer_keys/GS-I_key.pdf",
-  "size": 832476,
+  "size": 859740,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -1208,7 +1208,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2024/papers/GS-I.pdf",
-  "size": 3975339,
+  "size": 4015267,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -1217,7 +1217,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2024/papers/GS-II.pdf",
-  "size": 3590895,
+  "size": 3636015,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -1226,7 +1226,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2025/answer_keys/GS-II_key.pdf",
-  "size": 910463,
+  "size": 938180,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1235,7 +1235,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2025/answer_keys/GS-I_key.pdf",
-  "size": 1022613,
+  "size": 1050330,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1244,7 +1244,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2025/papers/GS-I.pdf",
-  "size": 22738602,
+  "size": 22804651,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1253,7 +1253,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CCE-Prelims/2025/papers/GS-II.pdf",
-  "size": 14300096,
+  "size": 14350650,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1262,7 +1262,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_Anthropology_CDPO_33_2023_24092024.pdf",
-  "size": 1169756,
+  "size": 1150025,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1271,7 +1271,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_ChildDev_CDPO_33_2023_24092024.pdf",
-  "size": 1159878,
+  "size": 1139769,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1280,7 +1280,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_Criminology_CDPO_33_2023_24092024.pdf",
-  "size": 1179466,
+  "size": 1159636,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1289,7 +1289,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_Eco_CDPO_33_2023_24092024.pdf",
-  "size": 1166845,
+  "size": 1147079,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1298,7 +1298,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_EduPsychology_CDPO_33_2023_24092024.pdf",
-  "size": 1174142,
+  "size": 1155063,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1307,7 +1307,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_GK_CDPO_33_2023_24092024.pdf",
-  "size": 1163784,
+  "size": 1143227,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1316,7 +1316,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_HomeSc_CDPO_33_2023_24092024.pdf",
-  "size": 1163620,
+  "size": 1143566,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1325,7 +1325,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_LabSoWelfare_CDPO_33_2023_24092024.pdf",
-  "size": 1182451,
+  "size": 1162283,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1334,7 +1334,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_Nutrition_CDPO_33_2023_24092024.pdf",
-  "size": 1161277,
+  "size": 1141700,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1343,7 +1343,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_Philosophy_CDPO_33_2023_24092024.pdf",
-  "size": 1144915,
+  "size": 1123879,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1352,7 +1352,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_SocialWork_CDPO_33_2023_24092024.pdf",
-  "size": 1145019,
+  "size": 1122905,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1361,7 +1361,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/answer_keys/Anskey_Sociology_CDPO_33_2023_24092024.pdf",
-  "size": 1162872,
+  "size": 1141852,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1370,7 +1370,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Anthropology-CDPO-33-2023.pdf",
-  "size": 2203867,
+  "size": 2118171,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1379,7 +1379,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Child-Dev-CDPO-33-2023.pdf",
-  "size": 2717560,
+  "size": 2595003,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1388,7 +1388,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Criminology-CDPO-33-2023.pdf",
-  "size": 3553598,
+  "size": 3389354,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1397,7 +1397,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Eco-CDPO-33-2023.pdf",
-  "size": 2977223,
+  "size": 2857929,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1406,7 +1406,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/EduPsych-CDPO-33-2023.pdf",
-  "size": 3493726,
+  "size": 3392275,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1415,7 +1415,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Eng-CDPO-33-2023.pdf",
-  "size": 961391,
+  "size": 988248,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1424,7 +1424,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/GK-CDPO-33-2023.pdf",
-  "size": 6182748,
+  "size": 5979466,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1433,7 +1433,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/HomeSc-CDPO-33-2023.pdf",
-  "size": 2490804,
+  "size": 2385468,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1442,7 +1442,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/LabSoWel-CDPO-33-2023.pdf",
-  "size": 3299070,
+  "size": 3127319,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1451,7 +1451,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Nutrition-CDPO-33-2023.pdf",
-  "size": 2275623,
+  "size": 2178493,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1460,7 +1460,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Philosophy-CDPO-33-2023.pdf",
-  "size": 2554554,
+  "size": 2445461,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1469,7 +1469,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/SocialWorks-CDPO-33-2023.pdf",
-  "size": 3316960,
+  "size": 3179076,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1478,7 +1478,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-CDPO/2023/papers/Sociology-CDPO-33-2023.pdf",
-  "size": 5673332,
+  "size": 5480945,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1487,7 +1487,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Chemical-Examiner/2023/answer_keys/Anskey_Paper-II_GA_27_2023_21062024.pdf",
-  "size": 1115718,
+  "size": 1097533,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1496,7 +1496,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Chemical-Examiner/2023/answer_keys/Anskey_Paper-I_Chem_SophIns_27_2023_21062024.pdf",
-  "size": 1134576,
+  "size": 1117240,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1505,7 +1505,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Chemical-Examiner/2023/papers/Chem-SophIns-CHEX-27-2023.pdf",
-  "size": 3166040,
+  "size": 3026023,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1514,7 +1514,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Chemical-Examiner/2023/papers/GA-Acts-Rules-CHEX-27-2023.pdf",
-  "size": 3363615,
+  "size": 3190136,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1523,7 +1523,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Computer-Operator/2024/answer_keys/Anskey_GS_CompOp_APSC_7_2024_10092024.pdf",
-  "size": 1107007,
+  "size": 1088438,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -1532,7 +1532,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Computer-Operator/2024/papers/GS-CompOp-07-2024.pdf",
-  "size": 3877349,
+  "size": 3717513,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -1541,7 +1541,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Conservation-Officer/2022/answer_keys/answer_key_04-2022.pdf",
-  "size": 1358634,
+  "size": 1386615,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2022,
@@ -1550,7 +1550,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Conservation-Officer/2022/papers/QP-Conserv-Officer-04-2022.pdf",
-  "size": 1969337,
+  "size": 2004057,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2022,
@@ -1559,7 +1559,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Cultural-Development-Officer/2023/answer_keys/anskey_CDO_25_2023.pdf",
-  "size": 1368860,
+  "size": 1396841,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1568,7 +1568,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Cultural-Development-Officer/2023/papers/CDO-Assa-Ben-Boro.pdf",
-  "size": 1342966,
+  "size": 1371399,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1577,7 +1577,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Cultural-Development-Officer/2023/papers/CDO-English.pdf",
-  "size": 761520,
+  "size": 788377,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1586,7 +1586,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Cultural-Development-Officer/2023/papers/CDO-GS.pdf",
-  "size": 4215391,
+  "size": 4250163,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1595,7 +1595,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-District-Museum-Officer/2025/answer_keys/Answerkey_District_Museum_Officer_34_2025.pdf",
-  "size": 1407012,
+  "size": 1434848,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1604,7 +1604,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-District-Museum-Officer/2025/papers/DMO-GS-Question-Paper-34-2025.pdf",
-  "size": 5985858,
+  "size": 6030005,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1613,7 +1613,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Enforcement-Inspector/2024/answer_keys/Updated_Anskey_EI_17_2024_25022025.pdf",
-  "size": 935029,
+  "size": 916304,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -1622,7 +1622,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Enforcement-Inspector/2024/papers/EI-GS-T-TR-Transport-Deptt.pdf",
-  "size": 866315,
+  "size": 905958,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -1631,7 +1631,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/AnsKey_Bio_GS_JSO_26_2023_02072024.pdf",
-  "size": 1117817,
+  "size": 1098074,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1640,7 +1640,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/AnsKey_Chem_GS_JSO_26_2023_02072024.pdf",
-  "size": 1131740,
+  "size": 1112232,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1649,7 +1649,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/AnsKey_Physics_GS_JSO_26_2023_02072024.pdf",
-  "size": 1122134,
+  "size": 1102886,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1658,7 +1658,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/Anskey_Bio_GS_SO_26_2023_25062024.pdf",
-  "size": 1171929,
+  "size": 1151446,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1667,7 +1667,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/Anskey_Drugs_Narco_GS_SO_26_2023_25062024.pdf",
-  "size": 1180882,
+  "size": 1160108,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1676,7 +1676,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/Anskey_Expl_GS_SO_26_2023_24062024.pdf",
-  "size": 1123236,
+  "size": 1106304,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1685,7 +1685,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/Anskey_Instrumentation_GS_SO_26_2023_26062024.pdf",
-  "size": 1167458,
+  "size": 1147311,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1694,7 +1694,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/Anskey_Ques_Docs_GS_SO_26_2023_24062024.pdf",
-  "size": 1185207,
+  "size": 1166513,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1703,7 +1703,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/Anskey_Serology_GS_SO_26_2023_26062024.pdf",
-  "size": 1164318,
+  "size": 1143523,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1712,7 +1712,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/answer_keys/Anskey_Toxicology_GS_SO_26_2023_26062024.pdf",
-  "size": 1176600,
+  "size": 1156664,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -1721,7 +1721,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Bio-GS-JSO-26-2023.pdf",
-  "size": 2489648,
+  "size": 2384700,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1730,7 +1730,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Bio-GS-SO-26-2023.pdf",
-  "size": 3050431,
+  "size": 2911045,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1739,7 +1739,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Chem-GS-JSO-26-2023.pdf",
-  "size": 2348264,
+  "size": 2251877,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1748,7 +1748,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/DrugsNarco-GS-SO-26-2023.pdf",
-  "size": 2460509,
+  "size": 2352469,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1757,7 +1757,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Expl-GS-SO-26-2023.pdf",
-  "size": 3959939,
+  "size": 3752272,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1766,7 +1766,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Instr-GS-SO-26-2023.pdf",
-  "size": 3349809,
+  "size": 3202924,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1775,7 +1775,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Physics-GS-JSO-26-2023.pdf",
-  "size": 3646576,
+  "size": 3479887,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1784,7 +1784,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Ques-Docs-SO-26-2023.pdf",
-  "size": 2936549,
+  "size": 2812113,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1793,7 +1793,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Sero-GS-SO-26-2023.pdf",
-  "size": 2659485,
+  "size": 2536482,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1802,7 +1802,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2023/papers/Toxic-GS-SO-26-2023.pdf",
-  "size": 3308969,
+  "size": 3157826,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -1811,7 +1811,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/answer_keys/Ans_Key_Sci_Officer_Dir_01_2025_Bio.pdf",
-  "size": 1067464,
+  "size": 1094728,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1820,7 +1820,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/answer_keys/Ans_Key_Sci_Officer_Dir_01_2025_Toxicology.pdf",
-  "size": 1075097,
+  "size": 1102361,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1829,7 +1829,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/answer_keys/Ans_Key_Sci_Officer_Directorate_01_2025.pdf",
-  "size": 1085089,
+  "size": 1112353,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1838,7 +1838,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/answer_keys/Ans_Key_Sci_Officer_Regional_01_2025.pdf",
-  "size": 1127912,
+  "size": 1155175,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1847,7 +1847,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/answer_keys/Ans_Key_Sci_Officer_Regional_Lab_01_2025_Bio.pdf",
-  "size": 1130583,
+  "size": 1157847,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1856,7 +1856,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Bio-GS-Directorate-01-2025.pdf",
-  "size": 2377300,
+  "size": 2412020,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1865,7 +1865,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Bio-GS-RegiLab-01-2025.pdf",
-  "size": 2523011,
+  "size": 2557731,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1874,7 +1874,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Drugs-Narco-GS-Directr-01-2025.pdf",
-  "size": 2609412,
+  "size": 2644132,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1883,7 +1883,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Inst-GS-RegionalLab-01-2025.pdf",
-  "size": 2577470,
+  "size": 2612190,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1892,7 +1892,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forensic-Scientific-Officer/2025/papers/Sci-Offic-Toxi-GS-Directr-01-2025.pdf",
-  "size": 2538786,
+  "size": 2573506,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -1901,7 +1901,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_Chemistry_Answerkey_22_2025.pdf",
-  "size": 1421293,
+  "size": 1448962,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1910,7 +1910,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_Comp_Sci_App_Answerkey_22_2025.pdf",
-  "size": 1442597,
+  "size": 1470428,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1919,7 +1919,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_Evn_Sci_Answerkey_22_2025.pdf",
-  "size": 1440501,
+  "size": 1468178,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1928,7 +1928,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_Forestry_Answerkey_22_2025.pdf",
-  "size": 1421851,
+  "size": 1449682,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1937,7 +1937,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_GK_Answerkey_22_2025.pdf",
-  "size": 1458712,
+  "size": 1486544,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1946,7 +1946,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_Geology_Answerkey_22_2025.pdf",
-  "size": 1437457,
+  "size": 1465283,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1955,7 +1955,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_Horticulture_Answerkey_22_2025.pdf",
-  "size": 1415955,
+  "size": 1443453,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1964,7 +1964,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Forest_Ranger_Physics_Answerkey_22_2025.pdf",
-  "size": 1411945,
+  "size": 1439621,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1973,7 +1973,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Ranger_Agriculture_Answerkey_22_2025.pdf",
-  "size": 1516006,
+  "size": 1543842,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1982,7 +1982,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Ranger_Botany_Answerkey_22_2025.pdf",
-  "size": 1424761,
+  "size": 1452412,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -1991,7 +1991,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Ranger_Maths_Answerkey_22_2025.pdf",
-  "size": 1522633,
+  "size": 1550458,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2000,7 +2000,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Ranger_Statistics_Answerkey_22_2025.pdf",
-  "size": 1561712,
+  "size": 1589534,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2009,7 +2009,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Ranger_Vet_Science_Answerkey_22_2025.pdf",
-  "size": 1541277,
+  "size": 1568936,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2018,7 +2018,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/answer_keys/Ranger_Zoology_Answerkey_22_2025.pdf",
-  "size": 1438249,
+  "size": 1466074,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2027,7 +2027,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Agriculture-QP-22-2025.pdf",
-  "size": 6709127,
+  "size": 6747722,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2036,7 +2036,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Botany-QP-22-2025.pdf",
-  "size": 7383341,
+  "size": 7421409,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2045,7 +2045,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Chemistry-QP-22-2025.pdf",
-  "size": 7649410,
+  "size": 7690533,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2054,7 +2054,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Comp-App-Sci-QP-22-2025.pdf",
-  "size": 5838875,
+  "size": 5876653,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2063,7 +2063,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-English-QP-22-2025.pdf",
-  "size": 2073494,
+  "size": 2104900,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2072,7 +2072,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Env-Sci-QP-22-2025.pdf",
-  "size": 6032368,
+  "size": 6069602,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2081,7 +2081,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Forestry-QP-22-2025.pdf",
-  "size": 5787126,
+  "size": 5825211,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2090,7 +2090,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-GK-QP-22-2025.pdf",
-  "size": 7703737,
+  "size": 7741304,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2099,7 +2099,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Geology-QP-22-2025.pdf",
-  "size": 4515142,
+  "size": 4553373,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2108,7 +2108,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Horti-QP-22-2025.pdf",
-  "size": 3508590,
+  "size": 3547010,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2117,7 +2117,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Mathematics-QP-22-2025.pdf",
-  "size": 7108485,
+  "size": 7145844,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2126,7 +2126,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Physics-QP-22-2025.pdf",
-  "size": 7231659,
+  "size": 7269447,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2135,7 +2135,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Statistics-QP-22-2025.pdf",
-  "size": 5745914,
+  "size": 5787643,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2144,7 +2144,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Vet-Sci-QP-22-2025.pdf",
-  "size": 3389112,
+  "size": 3426392,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2153,7 +2153,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Forest-Ranger/2025/papers/Forest-Ranger-Zoology-QP-22-2025.pdf",
-  "size": 7085822,
+  "size": 7124217,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2162,7 +2162,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Functional-Manager/2025/answer_keys/Fun_Mngr_Answerkey_19_2025.pdf",
-  "size": 2521367,
+  "size": 2501864,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2171,7 +2171,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Functional-Manager/2025/papers/Func-Mngr-Question-Paper-19-2025.pdf",
-  "size": 2602578,
+  "size": 2649463,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2180,7 +2180,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Grade-IV/2025/answer_keys/Answer_Keys_Grade_IV_APSC_30_2025.pdf",
-  "size": 2905176,
+  "size": 2933185,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2189,7 +2189,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Grade-IV/2025/papers/GradeIV-GS-30-2025.pdf",
-  "size": 2868935,
+  "size": 2912757,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2198,7 +2198,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Home-Guards-Class-I/2026/answer_keys/Home_Guards_Paper-I_Answerkey_02_2026.pdf",
-  "size": 1481085,
+  "size": 1508926,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2026,
@@ -2207,7 +2207,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Home-Guards-Class-I/2026/papers/Home-Guards-Paper-I-QP-02-2026.pdf",
-  "size": 6322394,
+  "size": 6363603,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2026,
@@ -2216,7 +2216,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Home-Guards-Class-I/2026/papers/Home-Guards-Paper-II-QP-02-2026.pdf",
-  "size": 2309169,
+  "size": 2343587,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2026,
@@ -2225,7 +2225,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Factories/2024/answer_keys/Anskey_GS_Insp_Fact_01_2024_09082024.pdf",
-  "size": 1110192,
+  "size": 1090102,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2234,7 +2234,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Factories/2024/papers/GS-INSPFAC-01-2024.pdf",
-  "size": 3406476,
+  "size": 3246151,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2243,7 +2243,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Legal-Metrology/2025/answer_keys/GStud_Legal_Metrology_AnsrKey_10_2025_03112025.pdf",
-  "size": 871861,
+  "size": 899342,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2252,7 +2252,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Legal-Metrology/2025/answer_keys/Gen_Sci_Legal_Metrology_AnsKey_10_2025_03112025.pdf",
-  "size": 875879,
+  "size": 903360,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2261,7 +2261,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Legal-Metrology/2025/papers/GScience-10-2025.pdf",
-  "size": 2660298,
+  "size": 2700226,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2270,7 +2270,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Legal-Metrology/2025/papers/GStu-10-2025.pdf",
-  "size": 3656073,
+  "size": 3696001,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2279,7 +2279,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Schools/2023/answer_keys/Ans_Keys_Insptr_of_Schools_32_2023.pdf",
-  "size": 1464936,
+  "size": 1437181,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -2288,7 +2288,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Schools/2023/papers/GS-32-2023-IS-DEEO.pdf",
-  "size": 4471531,
+  "size": 4304798,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -2297,7 +2297,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Schools/2025/answer_keys/Answerkey_Insp_of_School_07_2025.pdf",
-  "size": 1088025,
+  "size": 1115289,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2306,7 +2306,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Schools/2025/papers/Inspt-of-Schools-GS-07-2025.pdf",
-  "size": 5741817,
+  "size": 5781745,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2315,7 +2315,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/answer_keys/Ans_Key_Insp_Stat_GS_04_2023_03102023.pdf",
-  "size": 1450691,
+  "size": 1419039,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -2324,7 +2324,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Economics-Advt-04-2023.pdf",
-  "size": 841173,
+  "size": 851935,
   "board": "APSC",
   "kind": "notice",
   "year": 2023,
@@ -2333,7 +2333,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/English-Advt-04-2023.pdf",
-  "size": 1710995,
+  "size": 1701314,
   "board": "APSC",
   "kind": "notice",
   "year": 2023,
@@ -2342,7 +2342,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Insp-Stat-GK-04-2023.pdf",
-  "size": 3364240,
+  "size": 3400274,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -2351,7 +2351,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Mathematics-Advt-04-2023.pdf",
-  "size": 1128730,
+  "size": 1128524,
   "board": "APSC",
   "kind": "notice",
   "year": 2023,
@@ -2360,7 +2360,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2023/papers/Statistics-Advt-04-2023.pdf",
-  "size": 2458321,
+  "size": 2438889,
   "board": "APSC",
   "kind": "notice",
   "year": 2023,
@@ -2369,7 +2369,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/answer_keys/Ans_key_inspector_statistics_03_2025.pdf",
-  "size": 1142120,
+  "size": 1112862,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2378,7 +2378,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Eco-03-2025.pdf",
-  "size": 416539,
+  "size": 444018,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2387,7 +2387,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Eng-03-2025.pdf",
-  "size": 760016,
+  "size": 789063,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2396,7 +2396,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-GK-03-2025.pdf",
-  "size": 2767145,
+  "size": 2809774,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2405,7 +2405,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Math-03-2025.pdf",
-  "size": 745660,
+  "size": 776534,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2414,7 +2414,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Inspector-of-Statistics/2025/papers/QP-Insp-Stat-Stats-03-2025.pdf",
-  "size": 816622,
+  "size": 847404,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2423,7 +2423,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-Fishery/2025/answer_keys/JE_Civil_Fishery_GS&GE_Answerkey_17_2025.pdf",
-  "size": 2505193,
+  "size": 2484539,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2432,7 +2432,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-Fishery/2025/papers/JE-Civil-Fishery-GS-GE-QP-17-2025.pdf",
-  "size": 1868873,
+  "size": 1637971,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2441,7 +2441,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PHE/2023/answer_keys/Anskey_GS_JE_PHE_29_2023_15072024.pdf",
-  "size": 1124069,
+  "size": 1103706,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -2450,7 +2450,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PHE/2023/papers/GS-JE-PHE-29-2023.pdf",
-  "size": 2006600,
+  "size": 2045933,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -2459,7 +2459,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PHE/2025/answer_keys/JE_PHE_GS_Answerkey_27_2025.pdf",
-  "size": 452257,
+  "size": 431374,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2468,7 +2468,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PHE/2025/papers/JE-PHE-GS-QP-27-2025.pdf",
-  "size": 8049507,
+  "size": 7896143,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2477,7 +2477,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PWD-Civil/2025/answer_keys/AnsKey_GS_Gen_Eng_JE_05_2025.pdf",
-  "size": 1113827,
+  "size": 1141091,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2486,7 +2486,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PWD-Civil/2025/papers/GS-and-General-English-JE-Civil-PWD-05-2025.pdf",
-  "size": 2849693,
+  "size": 2892322,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2495,7 +2495,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PWD-Electrical/2026/answer_keys/03-2026_JE_Objection_GS_0001.pdf",
-  "size": 1512356,
+  "size": 1540185,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2026,
@@ -2504,7 +2504,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PWD-Electrical/2026/papers/03-2026-JE-GeneralStudies-QP.pdf",
-  "size": 4465769,
+  "size": 4510898,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2026,
@@ -2513,7 +2513,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PWD-Mechanical/2024/answer_keys/Anskey_GS_GE_JE_PWRD_10_2024_23122024.pdf",
-  "size": 943551,
+  "size": 923037,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2522,7 +2522,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PWD-Mechanical/2024/answer_keys/Anskey_GS_Mech_Engg_JE_PWRD_10_2024_23122024.pdf",
-  "size": 948543,
+  "size": 929021,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2531,7 +2531,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-PWD-Mechanical/2024/papers/GS-GE-JE-PWD-10-2024.pdf",
-  "size": 2560231,
+  "size": 2414177,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2540,7 +2540,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-Soil-Conservation/2025/answer_keys/JE_Soil_GK_Answerkey_26_2025.pdf",
-  "size": 1460874,
+  "size": 1488698,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2549,7 +2549,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-Soil-Conservation/2025/papers/JE-Soil-Civil-GK-QP-26-2025.pdf",
-  "size": 6728517,
+  "size": 6766568,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2558,7 +2558,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-WRD-Civil/2025/answer_keys/Answer_Key_GS-GE_14-2025.pdf",
-  "size": 1057203,
+  "size": 1084467,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2567,7 +2567,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-WRD-Civil/2025/papers/General-Studies-General-English-14-2025.pdf",
-  "size": 1976491,
+  "size": 2011211,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2576,7 +2576,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-WRD-Mechanical/2025/answer_keys/JE_Mech_WRD_GS&GE_Answerkey_18_2025.pdf",
-  "size": 2388307,
+  "size": 2415593,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2585,7 +2585,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-JE-WRD-Mechanical/2025/papers/JE-Mechanical-18-2025-GS-Eng.pdf",
-  "size": 2325269,
+  "size": 2365197,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2594,7 +2594,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/answer_keys/JAA_AnswerKey_Notification_24_2024.pdf",
-  "size": 1323898,
+  "size": 1352423,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2603,7 +2603,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Gen-Assamese-Alt-Eng-JAA-24-2024.pdf",
-  "size": 641011,
+  "size": 669724,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2612,7 +2612,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Gen-Eng-JAA-24-2024.pdf",
-  "size": 857694,
+  "size": 887505,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2621,7 +2621,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/JAA-Computer-Test-Question-Paper-24-2024.pdf",
-  "size": 1051283,
+  "size": 1080173,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2630,7 +2630,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Precis-writing-drafting-GK-JAA-24-2024.pdf",
-  "size": 1329214,
+  "size": 1362860,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2639,7 +2639,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Administrative-Assistant/2024/papers/Question-Paper-GS-JAA-24-2024.pdf",
-  "size": 4466428,
+  "size": 4167202,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2648,7 +2648,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Development-Officer/2025/answer_keys/Answerkey_GS_JDO_11_2025.pdf",
-  "size": 1067657,
+  "size": 1095201,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2657,7 +2657,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-Development-Officer/2025/papers/11-2025-jdo-qp.pdf",
-  "size": 5081862,
+  "size": 5125828,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2666,7 +2666,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-IPR-Officer/2023/answer_keys/ans_key_19-2023.pdf",
-  "size": 2320751,
+  "size": 2348840,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -2675,7 +2675,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Junior-IPR-Officer/2023/papers/JrInfoPR-19-2023.pdf",
-  "size": 5091032,
+  "size": 4901869,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -2684,7 +2684,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Law-Assistant/2024/answer_keys/Anskey_GA-II_Law_Asstt_03_2024_16072025.pdf",
-  "size": 938907,
+  "size": 919247,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2693,7 +2693,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Law-Assistant/2024/answer_keys/Anskey_Law-I_Law_Asstt_03_2024_16072025.pdf",
-  "size": 918133,
+  "size": 898892,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2702,7 +2702,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Law-Assistant/2024/papers/Question-Paper-GA-II-LawAssistt-3-2024.pdf",
-  "size": 3961411,
+  "size": 3689316,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2711,7 +2711,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Law-Assistant/2024/papers/Question-Paper-Law-I-3-2024.pdf",
-  "size": 3449998,
+  "size": 3200565,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2720,7 +2720,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Librarian-cum-Archive-Officer/2021/answer_keys/anskeys_13-2021.pdf",
-  "size": 1440021,
+  "size": 1407759,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2021,
@@ -2729,7 +2729,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Librarian-cum-Archive-Officer/2021/papers/Lib-Arch-Off-GS-InfoSc-13-2021.pdf",
-  "size": 4751406,
+  "size": 4506482,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2021,
@@ -2738,7 +2738,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Motor-Vehicle-Inspector/2024/answer_keys/Anskey_GS_MVI_08_2024_19082024.pdf",
-  "size": 1106689,
+  "size": 1086950,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2747,7 +2747,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Motor-Vehicle-Inspector/2024/papers/GS-MVI-08-2024.pdf",
-  "size": 4428358,
+  "size": 4253075,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2756,7 +2756,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Research-Assistant-Economic-Affairs/2024/answer_keys/Anskey_GS_RA_09_2024_27082024.pdf",
-  "size": 1144464,
+  "size": 1124535,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -2765,7 +2765,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Research-Assistant-Economic-Affairs/2024/papers/GS-CompApp-RA-09-2024.pdf",
-  "size": 4782421,
+  "size": 4558282,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -2774,7 +2774,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Research-Assistant-Finance/2025/answer_keys/RA_Finance(Budget)_AnswerKey_28_2025.pdf",
-  "size": 1389440,
+  "size": 1417274,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2783,7 +2783,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Research-Assistant-Finance/2025/papers/RA-Finance-Budget-Question-Paper-28-2025.pdf",
-  "size": 9971043,
+  "size": 10014931,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2792,7 +2792,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Research-Officer-RRSC/2023/answer_keys/ans_key_09-2023.pdf",
-  "size": 3116360,
+  "size": 3144369,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -2801,7 +2801,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Research-Officer-RRSC/2023/papers/Res-Office-09-2023.pdf",
-  "size": 2657565,
+  "size": 2537314,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -2810,7 +2810,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Senior-IPR-Officer/2023/answer_keys/ans_key_Sr_Info_Office_18_2023.pdf",
-  "size": 3084050,
+  "size": 3112059,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -2819,7 +2819,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Senior-IPR-Officer/2023/papers/SrInfoPR-18-2023.pdf",
-  "size": 5767907,
+  "size": 5553882,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -2828,7 +2828,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_Ans_Key_SCR_Geology.pdf",
-  "size": 1449607,
+  "size": 1477539,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2837,7 +2837,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_Ans_Key_SCR_Physics.pdf",
-  "size": 1444970,
+  "size": 1472732,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2846,7 +2846,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_Ans_Key_Soil_Chemistry.pdf",
-  "size": 1470664,
+  "size": 1498352,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2855,7 +2855,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_SCR_Agricul_Ans_0001.pdf",
-  "size": 1480745,
+  "size": 1508407,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2864,7 +2864,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_SCR_Agricul_Eng_Ans_0001.pdf",
-  "size": 1472093,
+  "size": 1499616,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2873,7 +2873,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_SCR_Botany_Ans_0001.pdf",
-  "size": 1471694,
+  "size": 1499549,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2882,7 +2882,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_SCR_ENV-SCIENCE_Ans.pdf",
-  "size": 1403292,
+  "size": 1431227,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2891,7 +2891,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_SCR_Forestry_Ans.pdf",
-  "size": 1384210,
+  "size": 1412313,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2900,7 +2900,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_SCR_Horticulture_Ans_0001.pdf",
-  "size": 1480146,
+  "size": 1507829,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2909,7 +2909,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/25-2025_SCR_Soil_Con_Dept_Ads_0001.pdf",
-  "size": 398007,
+  "size": 423166,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2918,7 +2918,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/answer_keys/Soil_Con_GK_Ans_0001.pdf",
-  "size": 1493951,
+  "size": 1521775,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -2927,7 +2927,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-AGRI.pdf",
-  "size": 2545604,
+  "size": 2581966,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2936,7 +2936,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-Botany.pdf",
-  "size": 6873042,
+  "size": 6909911,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2945,7 +2945,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-ENG.pdf",
-  "size": 2530320,
+  "size": 2563211,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2954,7 +2954,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-GK.pdf",
-  "size": 3725515,
+  "size": 3768676,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2963,7 +2963,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/25-2025-SCR-QP-Horticulture.pdf",
-  "size": 1656393,
+  "size": 1694503,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2972,7 +2972,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Chemistry-PYQ-Soil-Con-Rngr.pdf",
-  "size": 7203480,
+  "size": 7241650,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2981,7 +2981,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Environmental-Sc-PYQ.pdf",
-  "size": 7339663,
+  "size": 7377272,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2990,7 +2990,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Forestry-PYQ-Soil-Con-Rngr.pdf",
-  "size": 6907570,
+  "size": 6945800,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -2999,7 +2999,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Geology-PYQ-Soil-Con-Rngr.pdf",
-  "size": 5023659,
+  "size": 5062072,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -3008,7 +3008,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Soil-Conservation-Ranger/2025/papers/Physics-PYQ-Soil-Con-Rngr.pdf",
-  "size": 4994971,
+  "size": 5033588,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -3017,7 +3017,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Stenographer/2024/answer_keys/Notif_Ans_keys_GS_Steno_Gr-II_19_2024_26062025.pdf",
-  "size": 1180461,
+  "size": 1152801,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -3026,7 +3026,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Stenographer/2024/papers/STENO-Grade-I-paper-2025.pdf",
-  "size": 3549919,
+  "size": 3583470,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -3035,7 +3035,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Tourism-Development-Officer/2024/answer_keys/Anskey_GK_Arithmetic_TDO_05_2024_21102024.pdf",
-  "size": 1125839,
+  "size": 1104978,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -3044,7 +3044,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Tourism-Development-Officer/2024/papers/GKAMT-TDO-05-2024.pdf",
-  "size": 4625818,
+  "size": 4444190,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -3053,7 +3053,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Tourism-Development-Officer/2024/papers/GenEng-TDO-05-2024.pdf",
-  "size": 812674,
+  "size": 800920,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -3062,7 +3062,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Urban-Technical-Officer/2023/answer_keys/30PSC_CON_Exam-14_2023-2024.pdf",
-  "size": 325063,
+  "size": 338630,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -3071,7 +3071,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Urban-Technical-Officer/2023/answer_keys/anskey_16-2023_GS_GE.pdf",
-  "size": 1160890,
+  "size": 1140082,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2023,
@@ -3080,7 +3080,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Urban-Technical-Officer/2023/papers/Urban-Tech-GS-Gen-Eng-16-2023.pdf",
-  "size": 3727989,
+  "size": 3766619,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2023,
@@ -3089,7 +3089,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Urban-Technical-Officer/2025/answer_keys/AnsKey_UTO_Envt_Eng_29_2025.pdf",
-  "size": 1222427,
+  "size": 1201871,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -3098,7 +3098,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Urban-Technical-Officer/2025/answer_keys/anskey_GS_GE_29-2025.pdf",
-  "size": 840551,
+  "size": 867815,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2025,
@@ -3107,7 +3107,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Urban-Technical-Officer/2025/papers/UTO-GS-General-Eng-Question-Paper-29-2025.pdf",
-  "size": 5260427,
+  "size": 5031245,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2025,
@@ -3116,7 +3116,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Veterinary-Officer/2024/answer_keys/Anskey_AH_Vsc_VO_BVO_06_2024_16092024.pdf",
-  "size": 1168597,
+  "size": 1148442,
   "board": "APSC",
   "kind": "answer-key",
   "year": 2024,
@@ -3125,7 +3125,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/APSC-Veterinary-Officer/2024/papers/AH-Vsc-BO-BVO-6-2024.pdf",
-  "size": 2971536,
+  "size": 2837604,
   "board": "APSC",
   "kind": "question-paper",
   "year": 2024,
@@ -3134,7 +3134,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Assam-Police-Constable/2025/answer_keys/CWT-P2-SetA_key.pdf",
-  "size": 15358,
+  "size": 39629,
   "board": "Assam Police (SLPRB)",
   "kind": "answer-key",
   "year": 2025,
@@ -3143,7 +3143,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Assam-Police-Constable/2025/papers/CWT-P2-SetA.pdf",
-  "size": 944745,
+  "size": 1051598,
   "board": "Assam Police (SLPRB)",
   "kind": "question-paper",
   "year": 2025,
@@ -3152,7 +3152,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Assam-Police-SI/2020/papers/SI-2020-11-22-memory-based.pdf",
-  "size": 1203270,
+  "size": 1006969,
   "board": "Assam Police (SLPRB)",
   "kind": "question-paper",
   "year": 2020,
@@ -3161,7 +3161,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Assam-Police-SI/2025/answer_keys/CWT-P1-SetA_key.pdf",
-  "size": 16976,
+  "size": 40805,
   "board": "Assam Police (SLPRB)",
   "kind": "answer-key",
   "year": 2025,
@@ -3170,7 +3170,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Assam-Police-SI/2025/papers/CWT-P1-SetA.pdf",
-  "size": 621244,
+  "size": 716947,
   "board": "Assam Police (SLPRB)",
   "kind": "question-paper",
   "year": 2025,
@@ -3179,7 +3179,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Assam-Police-Written-Test/2019/papers/Paper-I.pdf",
-  "size": 1006771,
+  "size": 1035610,
   "board": "Assam Police (SLPRB)",
   "kind": "question-paper",
   "year": 2019,
@@ -3188,7 +3188,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Assam-Police-Written-Test/2019/papers/Paper-II.pdf",
-  "size": 1126475,
+  "size": 1157492,
   "board": "Assam Police (SLPRB)",
   "kind": "question-paper",
   "year": 2019,
@@ -3197,7 +3197,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DElEd-PET/2022/papers/PET-2022.pdf",
-  "size": 3891528,
+  "size": 3600526,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2022,
@@ -3206,7 +3206,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DElEd-PET/2024/papers/PET-2024.pdf",
-  "size": 127428,
+  "size": 160483,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2024,
@@ -3215,7 +3215,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DElEd-PET/2025/papers/PET-2025.pdf",
-  "size": 487720,
+  "size": 521087,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2025,
@@ -3224,7 +3224,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DHS-Grade-III/2021/papers/Paper.pdf",
-  "size": 4701134,
+  "size": 2406531,
   "board": "Health (DME/DHS/NHM)",
   "kind": "question-paper",
   "year": 2021,
@@ -3233,7 +3233,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DHS-Grade-III/2022/papers/Technical.pdf",
-  "size": 4907962,
+  "size": 2898796,
   "board": "Health (DME/DHS/NHM)",
   "kind": "question-paper",
   "year": 2022,
@@ -3242,7 +3242,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DHS-Grade-IV/2019/papers/Paper-SetA.pdf",
-  "size": 7112116,
+  "size": 7117810,
   "board": "Health (DME/DHS/NHM)",
   "kind": "question-paper",
   "year": 2019,
@@ -3251,7 +3251,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DHSFW/2019/papers/Field-Social-Worker.pdf",
-  "size": 4989866,
+  "size": 5015788,
   "board": "Health (DME/DHS/NHM)",
   "kind": "question-paper",
   "year": 2019,
@@ -3260,7 +3260,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DME/2025/answer_keys/G3-NonTechnical_provisional_key.pdf",
-  "size": 93351,
+  "size": 119633,
   "board": "Health (DME/DHS/NHM)",
   "kind": "answer-key",
   "year": 2025,
@@ -3269,7 +3269,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DME/2025/papers/G3-NonTechnical.pdf",
-  "size": 3357671,
+  "size": 3117022,
   "board": "Health (DME/DHS/NHM)",
   "kind": "question-paper",
   "year": 2025,
@@ -3278,7 +3278,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/DME/2025/papers/G3-Technical.pdf",
-  "size": 3468953,
+  "size": 1720612,
   "board": "Health (DME/DHS/NHM)",
   "kind": "question-paper",
   "year": 2025,
@@ -3287,7 +3287,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Dibrugarh-University-BEd-CET/2018/papers/Paper.pdf",
-  "size": 5726776,
+  "size": 4772416,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2018,
@@ -3296,7 +3296,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Dibrugarh-University-BEd-CET/2019/papers/Paper.pdf",
-  "size": 7433710,
+  "size": 6366795,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2019,
@@ -3305,7 +3305,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Dibrugarh-University-BEd-CET/2020/papers/Paper.pdf",
-  "size": 5735252,
+  "size": 4791242,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2020,
@@ -3314,7 +3314,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Dibrugarh-University-BEd-CET/2022/papers/Paper.pdf",
-  "size": 6769001,
+  "size": 5919793,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2022,
@@ -3323,7 +3323,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Dibrugarh-University-BEd-CET/2023/papers/Paper.pdf",
-  "size": 21806836,
+  "size": 20621304,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2023,
@@ -3332,7 +3332,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Forest-Guard/2021/papers/Paper.pdf",
-  "size": 4109735,
+  "size": 4054015,
   "board": "Other",
   "kind": "question-paper",
   "year": 2021,
@@ -3341,7 +3341,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Gauhati-High-Court-JAA/2012/papers/Paper.pdf",
-  "size": 7152891,
+  "size": 6882448,
   "board": "Gauhati High Court",
   "kind": "question-paper",
   "year": 2012,
@@ -3350,7 +3350,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Gauhati-High-Court-JAA/2014/papers/Paper.pdf",
-  "size": 898306,
+  "size": 627495,
   "board": "Gauhati High Court",
   "kind": "question-paper",
   "year": 2014,
@@ -3359,7 +3359,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Gauhati-High-Court-JAA/2018/papers/Paper.pdf",
-  "size": 465622,
+  "size": 194450,
   "board": "Gauhati High Court",
   "kind": "question-paper",
   "year": 2018,
@@ -3368,7 +3368,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Gauhati-High-Court-JAA/2023/papers/Paper.pdf",
-  "size": 5156319,
+  "size": 4898351,
   "board": "Gauhati High Court",
   "kind": "question-paper",
   "year": 2023,
@@ -3377,7 +3377,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/HS-TET/2021/papers/Paper-I.pdf",
-  "size": 493630,
+  "size": 546120,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3386,7 +3386,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/HS-TET/2021/papers/Paper-II-OptionB-Science.pdf",
-  "size": 1473922,
+  "size": 1823466,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3395,7 +3395,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/HS-TET/2021/papers/Paper-II-OptionB_INCOMPLETE.pdf",
-  "size": 1048576,
+  "size": 1230831,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3404,7 +3404,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/HS-TET/2021/papers/Paper-II-OptionC.pdf",
-  "size": 452444,
+  "size": 512989,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3413,7 +3413,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/HS-TET/2021/papers/Paper-II.pdf",
-  "size": 406008,
+  "size": 465884,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3422,7 +3422,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/PNRD/2018/papers/Paper-2-SeriesA.pdf",
-  "size": 594402,
+  "size": 624937,
   "board": "PnRD",
   "kind": "question-paper",
   "year": 2018,
@@ -3431,7 +3431,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/PNRD/2018/papers/Paper-Group-A.pdf",
-  "size": 21144491,
+  "size": 21174269,
   "board": "PnRD",
   "kind": "question-paper",
   "year": 2018,
@@ -3440,7 +3440,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/PNRD/2020/papers/Paper-English.pdf",
-  "size": 6298950,
+  "size": 2982800,
   "board": "PnRD",
   "kind": "question-paper",
   "year": 2020,
@@ -3449,7 +3449,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/PNRD/2020/papers/Paper.pdf",
-  "size": 3234064,
+  "size": 2985883,
   "board": "PnRD",
   "kind": "question-paper",
   "year": 2020,
@@ -3458,7 +3458,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Secondary-TET/2013/papers/English-Part-2.pdf",
-  "size": 365913,
+  "size": 386213,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2013,
@@ -3467,7 +3467,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/Secretariat-JAA/2018/papers/Paper.pdf",
-  "size": 16575682,
+  "size": 13234703,
   "board": "Assembly Secretariat",
   "kind": "question-paper",
   "year": 2018,
@@ -3476,7 +3476,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET-cum-Recruitment/2024/papers/BTR-Graduate-Teacher.pdf",
-  "size": 22828955,
+  "size": 18743445,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2024,
@@ -3485,7 +3485,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET-cum-Recruitment/2025/papers/Paper-I.pdf",
-  "size": 9036953,
+  "size": 1118023,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2025,
@@ -3494,7 +3494,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET-cum-Recruitment/2025/papers/Paper-II.pdf",
-  "size": 10320025,
+  "size": 1206615,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2025,
@@ -3503,7 +3503,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2012/papers/Paper-unverified.pdf",
-  "size": 8991111,
+  "size": 6637135,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2012,
@@ -3512,7 +3512,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2019/papers/Paper-I.pdf",
-  "size": 913765,
+  "size": 990302,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2019,
@@ -3521,7 +3521,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2019/papers/Paper-II.pdf",
-  "size": 1147991,
+  "size": 1225943,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2019,
@@ -3530,7 +3530,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2021/papers/Paper-I.pdf",
-  "size": 1918049,
+  "size": 2043532,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3539,7 +3539,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2021/papers/Paper-II.pdf",
-  "size": 2504428,
+  "size": 2675879,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3548,7 +3548,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2021/papers/Special-Paper-I.pdf",
-  "size": 805477,
+  "size": 886362,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2021,
@@ -3557,7 +3557,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2023/papers/Paper-I.pdf",
-  "size": 498429,
+  "size": 666851,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2023,
@@ -3566,7 +3566,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2023/papers/Paper-II.pdf",
-  "size": 562135,
+  "size": 762602,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2023,
@@ -3575,7 +3575,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2026/answer_keys/Special-Paper-II_final_key.pdf",
-  "size": 620145,
+  "size": 701239,
   "board": "Education (TET)",
   "kind": "answer-key",
   "year": 2026,
@@ -3584,7 +3584,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2026/answer_keys/Special-Paper-I_final_key.pdf",
-  "size": 545883,
+  "size": 591151,
   "board": "Education (TET)",
   "kind": "answer-key",
   "year": 2026,
@@ -3593,7 +3593,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2026/papers/Special-Paper-I.pdf",
-  "size": 1287729,
+  "size": 1448774,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2026,
@@ -3602,7 +3602,7 @@
  {
   "repo": "assam-exam-pyq",
   "path": "dataset/exams/TET/2026/papers/Special-Paper-II.pdf",
-  "size": 1619775,
+  "size": 1817247,
   "board": "Education (TET)",
   "kind": "question-paper",
   "year": 2026,
