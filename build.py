@@ -143,6 +143,7 @@ EBOOKS = [("adre-solved-papers", "ADRE Solved Papers", "SLRC Grade III and IV, 2
   ("assam-tet-solved-papers", "Assam TET Solved Papers", "TET and HS TET, 2021", "3 papers · 320 questions · 36 pages", 0.5),
   ("assam-police-solved-papers", "Assam Police Solved Papers", "SI and Constable written tests, 2025", "2 papers · 200 questions · 19 pages", 0.5),
   ("assam-health-dme-solved-papers", "Assam Health (DME) Solved Papers", "Grade III Technical and Non-Technical, 2025", "2 papers · 96 questions · 12 pages", 0.3)]
+CA = [("November", 18, 15, 13), ("October", 18, 19, 15), ("September", 20, 10, 14), ("August", 29, 20, 16), ("July", 18, 17, 15)]
 def bookcard(slug_, title, sub, facts, mb, href=None, label="Download PDF"):
     return f"""<article class="card book"><img src="../assets/ebooks/{slug_}.jpg" alt="Cover of {e(title)}" width="238" height="337" loading="lazy">
 <div><h3>{e(title)}</h3><p class="small">{e(sub)}</p><p class="small muted">{e(facts)} · {mb} MB</p><a class="btn small" href="{href or REL + slug_ + '.pdf'}">{label}</a></div></article>"""
@@ -150,6 +151,8 @@ eb = f"""<nav class="crumb small"><a href="../">All downloads</a> / Free ebooks<
 <section class="hero"><p class="eyebrow">Free · No sign-up</p><h1>Free ebooks for Assam exams</h1>
 <p class="lede" lang="as">অসমৰ পৰীক্ষাৰ বাবে বিনামূলীয়া ই-বুক।</p>
 <p class="lede">Real previous-year papers printed in full, each followed by its answer key and explanations. Every answer says whether it comes from the board's official key or from AxomRank. Download, print, share.</p></section>
+<section><h2>New this month</h2><div class="grid two books">{bookcard("assistant-professor-six-subject-pyq-book", "Assistant Professor: Six-Subject PYQ Book", "History, geography, polity, maths, reasoning and English. Made for ACSRB aspirants; useful for ADRE, DME, APSC Prelims, TET and all", "4,352 questions · 370 pages", 3.0)}{bookcard("where-the-marks-are-pyq-analysis", "Where the Marks Are: PYQ Analysis", "What 12,867 real questions say about 13 subjects, and in what order to study them", "52 pages", 0.5)}</div></section>
+<section><h2>Monthly current affairs</h2><p>Assam first, then India, then the world. Each issue has ten things to remember, quick lists and 25 questions with answers.</p><div class="grid two books">{"".join(bookcard(f"current-affairs-{m.lower()}-2026", f"{m} 2026", f"Current affairs: {a} Assam events, {b} from India and the world", f"25 questions · {p} pages", .3) for m, a, b, p in CA)}</div></section>
 <section><h2>Solved Papers</h2><div class="grid two books">{"".join(bookcard(*b) for b in EBOOKS)}</div></section>
 <section><h2>Practice books</h2><div class="grid two books">{bookcard("assam-gk-pyq-book", "Assam GK: Previous Year Questions", "Every Assam question from ADRE, APSC, Police, TET and more, by subject", "1,248 questions · 9 chapters · 124 pages", 1.2)}{bookcard("assam-flashcards", "Assam GK flashcards", "Districts, national parks, refineries, temples, Ahom kings and key dates", "186 fold-and-cut cards · 29 pages", 0.8)}</div></section>
 <section><h2>Poster</h2><div class="grid two books">{bookcard("assam-through-the-ages", "Assam Through the Ages", "59 key dates from c. 350 CE to today, in English and Assamese", "A2 poster for your study wall", 0.2, REL + "assam-through-the-ages-A2.pdf", "Download print PDF")}</div>
