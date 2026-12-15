@@ -138,11 +138,11 @@ home = f"""<section class="hero"><p class="eyebrow">Free · No sign-up</p>
 
 # free ebooks page
 REL = "https://github.com/axomrank/axomrank-downloads/releases/download/ebooks-2026-12/"
-EBOOKS = [("adre-solved-papers", "ADRE Solved Papers", "SLRC Grade III and IV, 2022 and 2024", "10 papers · 1,290 questions · 104 pages", 4.5),
-  ("apsc-cce-prelims-solved-papers", "APSC CCE Prelims Solved Papers", "General Studies I and II, 2023 to 2025", "6 papers · 534 questions · 92 pages", 3.8),
-  ("assam-tet-solved-papers", "Assam TET Solved Papers", "TET and HS TET, 2021", "3 papers · 320 questions · 35 pages", 1.0),
-  ("assam-police-solved-papers", "Assam Police Solved Papers", "SI and Constable written tests, 2025", "2 papers · 200 questions · 18 pages", 0.7),
-  ("assam-health-dme-solved-papers", "Assam Health (DME) Solved Papers", "Grade III Technical and Non-Technical, 2025", "2 papers · 96 questions · 12 pages", 0.4)]
+EBOOKS = [("adre-solved-papers", "ADRE Solved Papers", "SLRC Grade III and IV, 2022 and 2024", "10 papers · 1,290 questions · 105 pages", 2.3),
+  ("apsc-cce-prelims-solved-papers", "APSC CCE Prelims Solved Papers", "General Studies I and II, 2023 to 2025", "6 papers · 534 questions · 97 pages", 3.0),
+  ("assam-tet-solved-papers", "Assam TET Solved Papers", "TET and HS TET, 2021", "3 papers · 320 questions · 36 pages", 0.5),
+  ("assam-police-solved-papers", "Assam Police Solved Papers", "SI and Constable written tests, 2025", "2 papers · 200 questions · 19 pages", 0.5),
+  ("assam-health-dme-solved-papers", "Assam Health (DME) Solved Papers", "Grade III Technical and Non-Technical, 2025", "2 papers · 96 questions · 12 pages", 0.3)]
 def bookcard(slug_, title, sub, facts, mb, href=None, label="Download PDF"):
     return f"""<article class="card book"><img src="../assets/ebooks/{slug_}.jpg" alt="Cover of {e(title)}" width="238" height="337" loading="lazy">
 <div><h3>{e(title)}</h3><p class="small">{e(sub)}</p><p class="small muted">{e(facts)} · {mb} MB</p><a class="btn small" href="{href or REL + slug_ + '.pdf'}">{label}</a></div></article>"""
@@ -151,7 +151,7 @@ eb = f"""<nav class="crumb small"><a href="../">All downloads</a> / Free ebooks<
 <p class="lede" lang="as">অসমৰ পৰীক্ষাৰ বাবে বিনামূলীয়া ই-বুক।</p>
 <p class="lede">Real previous-year papers printed in full, each followed by its answer key and explanations. Every answer says whether it comes from the board's official key or from AxomRank. Download, print, share.</p></section>
 <section><h2>Solved Papers</h2><div class="grid two books">{"".join(bookcard(*b) for b in EBOOKS)}</div></section>
-<section><h2>Practice books</h2><div class="grid two books">{bookcard("assam-gk-pyq-book", "Assam GK: Previous Year Questions", "Every Assam question from ADRE, APSC, Police, TET and more, by subject", "1,248 questions · 9 chapters · 117 pages", 3.3)}{bookcard("assam-flashcards", "Assam GK flashcards", "Districts, national parks, refineries, temples, Ahom kings and key dates", "186 fold-and-cut cards · 27 pages", 0.8)}</div></section>
+<section><h2>Practice books</h2><div class="grid two books">{bookcard("assam-gk-pyq-book", "Assam GK: Previous Year Questions", "Every Assam question from ADRE, APSC, Police, TET and more, by subject", "1,248 questions · 9 chapters · 124 pages", 1.2)}{bookcard("assam-flashcards", "Assam GK flashcards", "Districts, national parks, refineries, temples, Ahom kings and key dates", "186 fold-and-cut cards · 29 pages", 0.8)}</div></section>
 <section><h2>Poster</h2><div class="grid two books">{bookcard("assam-through-the-ages", "Assam Through the Ages", "59 key dates from c. 350 CE to today, in English and Assamese", "A2 poster for your study wall", 0.2, REL + "assam-through-the-ages-A2.pdf", "Download print PDF")}</div>
 <p class="small"><a href="{REL}assam-through-the-ages.png">Download as an image (PNG, 1 MB)</a> for your phone.</p></section>
 <section class="cta card"><h2>Rather sit the paper against the clock?</h2><p>The same papers are free timed mock tests, with negative marking and a subject-wise report.</p><p><a class="btn" href="https://mock.axomrank.com/">Take a mock test</a></p></section>"""
